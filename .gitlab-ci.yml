@@ -1,0 +1,16 @@
+stages:
+  - build
+  - test
+  - deploy
+
+build:
+  script:
+    - chmod +x app.sh
+
+test:
+  script:
+    - ./app.sh
+
+deploy:
+  script:
+    - cp app.sh /tmp/
